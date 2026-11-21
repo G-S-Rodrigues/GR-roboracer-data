@@ -17,7 +17,7 @@
 | margin (m per side) | 0.4 |
 | curvlim (1/m) | 1.348436777 |
 | tyre set | gym_fit |
-| vehicle file | `config/vehicles/f1tenth_gym_limits.yaml` sha256 `cbfcb3c1143612658e020a67fc70311bc8abe652ad930ace3612eae3b4aa3cd7` |
+| vehicle file | `config/vehicles/f1tenth_gym_limits.yaml` sha256 `369ac014eeebf3882deefa302e3301c690d9590af24ab6b7ccff1fb0971324f3` |
 | ggv.csv sha256 | `06e4a7e780fb3676ccb39123ce21a3c04a610e6396c9714a533843a4d68daed0` |
 | ax_max_machines.csv sha256 | `1cf5f7b61a56f439cde3cf503acc1939dff7b4f66841b015f533fb1b35f8da3e` |
 

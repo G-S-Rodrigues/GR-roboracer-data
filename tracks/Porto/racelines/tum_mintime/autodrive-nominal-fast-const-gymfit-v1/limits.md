@@ -17,7 +17,7 @@
 | margin (m per side) | 0.4 |
 | curvlim (1/m) | 1.781950314 |
 | tyre set | gym_fit |
-| vehicle file | `config/vehicles/autodrive_roboracer_fast.yaml` sha256 `04af38e0515fb8d06ee2611e5594d0c18cb1addce34d8f65613bded3f6157c05` |
+| vehicle file | `config/vehicles/autodrive_roboracer_fast.yaml` sha256 `d8f0c6cf6122bff1f9c21bf0740cb658b3da4bbd325c1bea2495e172d408e9e2` |
 | ggv.csv sha256 | `51783356985fd5f5643343be4723abb63d4c22c1c225c3d61190867110484260` |
 | ax_max_machines.csv sha256 | `782dd9010ec88600d42342507717858e5c67a27a36f1afbd840b066e108138fd` |
 

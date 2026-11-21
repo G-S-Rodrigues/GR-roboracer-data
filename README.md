@@ -153,3 +153,7 @@ e64564a05e46ce2c74606c319ebf860d96459a3160ca7eddb3a53b034c0b4524  tracks/Porto/m
 45fa9436b73cfb0706f88ce44166e443b9d795233b0cd4641271ca8f75df8503  tracks/Porto/maps/mola/Porto_grid.png
 bc428479c57fe5837af0f657ae067269f5e28e7ddedd21d24bf23c9bde862969  tracks/Porto/maps/mola/Porto_grid.yaml
 ```
+
+## Raceline records re-pinned for the roboracer rename (#104)
+
+The five raceline records were re-pinned, not regenerated: GR-roboracer renamed its `racing_*` packages to `roboracer_*`, which changed the bytes of the vehicle file and of `raceline/vehicle.py` and `raceline/track.py`. Only `vehicle.sha256`, the `code:` blobs of those two files and the `limits.md` vehicle row changed; the raceline, verdict and every value are untouched. GR-roboracer's RACELINE-1395 proves each record current and its verdict identical.

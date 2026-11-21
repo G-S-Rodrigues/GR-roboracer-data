@@ -25,7 +25,7 @@ env -u PYTHONPATH uv run --project raceline --locked python -m raceline.track_fr
 **Direction:** clockwise, from the sim's own data (#44 part 10, 2026-10-31): the 21 checkpoints,
 the spawn heading (+x at the mapped spawn, where a counter-clockwise track runs against the car) and the
 recorded drive. So `porto.yaml` is extracted `--direction cw` from `--start-pose 0 0 3.14159`
-(`s = 0` near the map origin, which need not be the sim's lap line: racing_metrics counts from its first
+(`s = 0` near the map origin, which need not be the sim's lap line: roboracer_metrics counts from its first
 sample). A first live drive of the stack along it ran 21.5 laps of path in 300 s with no stale-input
 latch; the sim's own lap counter confirms it in part 10 Step 7.
 
