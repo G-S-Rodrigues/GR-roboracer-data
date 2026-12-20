@@ -16,7 +16,7 @@ ground_truth_map:
   image_sha256: 404a72551715fbf48ebcbd5b3b4093fcdf62934fb815898b144a017fe2c02efe
 vehicle:
   path: config/vehicles/autodrive_roboracer_fast.yaml
-  sha256: 04af38e0515fb8d06ee2611e5594d0c18cb1addce34d8f65613bded3f6157c05
+  sha256: d8f0c6cf6122bff1f9c21bf0740cb658b3da4bbd325c1bea2495e172d408e9e2
   ggv_sha256: 51783356985fd5f5643343be4723abb63d4c22c1c225c3d61190867110484260
   ax_max_machines_sha256: 782dd9010ec88600d42342507717858e5c67a27a36f1afbd840b066e108138fd
   dynamics_sha256: ae582d4face0de51aa94eebec0c85186d58a857006933c1aec9a7a2a107ba1e0
@@ -26,9 +26,9 @@ code:
   raceline/extract.py: 9ba6b219cd34d0a72d6253b0267d47529c30b4c0
   raceline/geometry.py: 4c585f7c0f19531314025a69f0401c4ccc41e6b1
   raceline/optimize.py: c3986541a4b5d582c4ae6022782a507ec0cb7331
-  raceline/track.py: a9f334b165f2bb0d5e24b5e8f1371388b7459510
+  raceline/track.py: b91188143b957b23f86e9f5e9fadb600965be328
   raceline/tum.py: 605d04c92b05ddda157872287999c7a434ba79c1
-  raceline/vehicle.py: e02f20a99b6836d9423747051717104e558eb97b
+  raceline/vehicle.py: d2acf5a7bc4581aa31541469c0b12a05612894aa
   raceline/verify.py: 4392abaeaeab73b762eaf130a3e6ec310d7202af
   tum_env/pyproject.toml: a85e0123eb63160bad89f0d22a1dd7c739973ce7
   tum_env/run_tum.py: 8d63a410134d23d0999b8ab55024529820fe9932

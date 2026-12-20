@@ -17,7 +17,7 @@
 | margin (m per side) | 0.3 |
 | curvlim (1/m) | 1.281191572 |
 | tyre set | n/a |
-| vehicle file | `config/vehicles/f1tenth_default.yaml` sha256 `1a7be711f78a22811b46ed3367983dd977b2cf86ec06a0a2f7779aa462be7eed` |
+| vehicle file | `config/vehicles/f1tenth_default.yaml` sha256 `b985d3abdda09799e3e030607de1b578984e0e2f722f99828a32519ce81b2593` |
 | ggv.csv sha256 | `0ecbace704e9c30cfef04a08f6d43e8c99e4c85ad135ba0bd7b2497ed6d5c5c9` |
 | ax_max_machines.csv sha256 | `0f17ea3c0efd599026ef7bebb1fd3325da39cf81689f8f7ad3bf473449b1bbd8` |
 
