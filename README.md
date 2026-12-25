@@ -88,6 +88,8 @@ The name is matched to a vehicle file by the record's `vehicle_version` and `veh
 | `gym-nominal-std-const-v1` | `f1tenth_default.yaml` | `f1tenth-default-v1` |
 | `gym-model-std-const-v1` | `f1tenth_gym_limits.yaml` | `f1tenth-gym-limits-v1` |
 | `autodrive-nominal-fast-const-gymfit-v1` | `autodrive_roboracer_fast.yaml` | `autodrive-roboracer-fast-v1` |
+| `autodrive-identified-full-const-window050cm-v1` | `autodrive_roboracer_uncapped_window050.yaml` | `autodrive-roboracer-uncapped-window050-v1` |
+| `autodrive-identified-full-const-window200cm-v1` | `autodrive_roboracer_uncapped.yaml` | `autodrive-roboracer-uncapped-v1` |
 
 ## tracks/
 
