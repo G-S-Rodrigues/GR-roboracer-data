@@ -35,13 +35,13 @@
 
 ## Provenance
 
-Simulator: AutoDRIVE (roboracer), Porto. Source: `config/vehicles/autodrive_roboracer_uncapped_window050.yaml` (vehicle_parameter_version autodrive-roboracer-uncapped-window050-v1); geometry as `autodrive_roboracer.yaml`. Caps: none set by hand. Speed 23.0 m/s and yaw rate 12.0 rad/s are planning bounds the line does not reach; acceleration and braking are the identified laws of `config/vehicles/autodrive_roboracer/limits_sliding.yaml`, drive 5.38 - 0.273 v and braking 5.4 + 0.273 v, both `inferred`; steering slew 3.2 rad/s (`identified.yaml`). Grip: a_y 9.81 is assumed (mu 1.0 of the prefab, not measured), so `const`; tyre set gym_fit.
+Simulator: AutoDRIVE (roboracer), Porto. Source: `config/vehicles/autodrive_roboracer_uncapped_window050.yaml` (vehicle_parameter_version autodrive-roboracer-uncapped-window050-v1); geometry as `autodrive_roboracer.yaml`. Caps: none that binds. Speed 23.0 m/s and yaw rate 12.0 rad/s are hand-chosen planning bounds the line does not reach; acceleration and braking are the identified laws of `config/vehicles/autodrive_roboracer/limits_sliding.yaml`, drive 5.38 - 0.273 v and braking 5.4 + 0.273 v, both `inferred`; steering slew 3.2 rad/s (`identified.yaml`). Grip: a_y 9.81 is assumed (mu 1.0 of the prefab, not measured), so `const`; tyre set gym_fit. The measured lateral peaks in `limits_sliding.yaml` are lower, 5.10 to 7.33 m/s^2 at radii 1.21 to 3.08 m (open loop, marked as lower bounds); this line's a_y peaks at 9.71 m/s^2 and is above 7.33 on 24 % of its length.
 
 Curvature window: 0.5 m. The line with the other window is `autodrive-identified-full-const-window200cm-v1`.
 
-Lap estimate 6.296 s: an estimate from the vehicle model, never driven. Combined grip peaks at 0.993 and never asks for more than 1. Top speed 7.75 m/s, hardest braking 5.59 m/s^2 at 7.50 m/s.
+Lap estimate 6.296 s: an estimate from the vehicle model, never driven. Combined grip, hypot(a_x, a_y) over the assumed 9.81, peaks at 0.993: inside that circle everywhere. With the braking table as the long axis of an ellipse (a_y 9.81 the other) it peaks at 1.008 and is over 1 on 0.7 % of the length. Top speed 7.75 m/s, hardest braking 5.59 m/s^2 at 7.50 m/s.
 
-The solver braked at 5.29 m/s^2, not the 6.0 of the spec's table. Braking was measured only up to 4.92 m/s (6.04 m/s^2 there), so drive and brake above that speed are extrapolated, up to this line's 7.75 m/s.
+The solver braked at 5.29 m/s^2, not the 6.0 of the spec's table. Braking was measured only up to 4.92 m/s (6.04 m/s^2 there), so drive and brake above that speed are extrapolated, up to this line's 7.75 m/s. At 4.92 m/s the braking law gives 6.74 m/s^2 against the 6.04 measured. The final line brakes harder than the solver did because the speed reprofile on the exported path lets it brake up to the braking table, which rises with speed.
 
 The active-limits row is the solver's share of its nodes; on the final line, after the speed reprofile, 28 % of the length is within 2 % of the drive table.
 
