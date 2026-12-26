@@ -134,6 +134,23 @@ e7bbdaaa7e4fe1ec60cbb9a8e3fb045899ab7402de69cc4f7a43c008958385ee  tracks/Spielbe
 e68d5ca3b08d35af103a42606fe176d64639e2dbce3794713994511f29286905  tracks/Spielberg/racelines/tum_mintime/gym-model-std-const-v1/raceline.csv
 ```
 
+### Sim-league tracks
+
+`tracks/SRL_2025_CDC_TF/`, `tracks/SRL_2025_ICRA/`, `tracks/SRL_2026_ICRA/` and `tracks/SRL_2026_IROS/` hold maps made
+from the track models of the RoboRacer sim-racing league. They are not official maps and their direction is not
+confirmed; each folder's `README.md` and `NOTICE.md` say more. `sha256sum` from the repo root:
+
+```
+f3202e09b3d0c8c4c36a4087f4fe482c70dd3492b8698c017dfc80dfca504c27  tracks/SRL_2025_CDC_TF/SRL_2025_CDC_TF.png
+7cd903e4418cabbf157488e6f896848057938adb187f6a6c489f505be46c75bc  tracks/SRL_2025_CDC_TF/SRL_2025_CDC_TF.yaml
+f54c899f76157fcbb7cbe96c03b21574b0d8676834ba448f3986cb7b18988863  tracks/SRL_2025_ICRA/SRL_2025_ICRA.png
+60b2d7417fb639df96767a4c3fa87ec9a30cb1d06f8b8d1a3a6d618b435c8cdf  tracks/SRL_2025_ICRA/SRL_2025_ICRA.yaml
+3925160df1ba4df2d4b5b0bd1ec2fdf0e7612b0c69d62a5654365d58e8fa0acd  tracks/SRL_2026_ICRA/SRL_2026_ICRA.png
+63cf106a9a8bd27fa98245ff55b6f71568fff8db8a9842b9d3bc75ad37c8ab01  tracks/SRL_2026_ICRA/SRL_2026_ICRA.yaml
+3d1e85c11bf7889f17a3a9427b68a69717e2c3ad920530da1e659afb2f99503b  tracks/SRL_2026_IROS/SRL_2026_IROS.png
+b24778dfdf320d4ff47f2c0b9041681a28191c54ceabf85ed24d1f0bde8b2644  tracks/SRL_2026_IROS/SRL_2026_IROS.yaml
+```
+
 ### tracks/Porto/maps/slam_toolbox/res_0050
 
 Provenance, scores and commands: `tracks/Porto/maps/slam_toolbox/res_0050/README.md`. `tracks/Porto/NOTICE.md`

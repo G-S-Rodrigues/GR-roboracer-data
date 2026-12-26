@@ -57,3 +57,11 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
+
+## Sim-league tracks - provenance
+
+In `tracks/SRL_2025_ICRA/`, `tracks/SRL_2025_CDC_TF/`, `tracks/SRL_2026_ICRA/`, `tracks/SRL_2026_IROS/`, the `.png` and `.yaml` maps are made from the track models of
+`AutoDRIVE-Ecosystem/AutoDRIVE-RoboRacer-Racetracks` at `cf3cf1e5d37489f4768c8041706e53977e4d6bc7`,
+directory `Sim Racing Tracks/`, licensed **BSD-2-Clause**. They are not official maps. The licence text is the one in
+the Porto section above (same upstream repository and commit); each folder's `NOTICE.md` also carries it, with the
+model's and the map's sha256. It does not cover the folders' `racelines/`, which this stack built.
