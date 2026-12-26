@@ -50,4 +50,4 @@ Closest approach to an occupied cell of the original map (not the cleaned map th
 
 Curvature window: 0.5 m. The line with the other window is `autodrive-identified-full-const-window200cm-v2`.
 
-Lap estimate 7.036 s, from the vehicle model. Driven on the AutoDRIVE simulator on 2026-12-26 with Pure Pursuit and ground-truth pose, 3 valid drives: 7.066 s mean of 9 flying laps (7.061 to 7.070), no wall hit, the front never let go. Highest speed x yaw rate held 0.3 s: 6.1 to 6.3 m/s^2. Source: the run's `2026-12-26-porto-window-comparison.md`.
+Lap estimate 7.036 s, from the vehicle model. Driven on the AutoDRIVE simulator (2026-iros-practice) on 2026-12-26 with Pure Pursuit and ground-truth pose, 9 valid drives, 27 flying laps: 7.068 s mean (7.061 to 7.089), no slide, no wall hit. Highest speed x yaw rate held 0.3 s: 6.1 to 6.3 m/s^2. Two slides are too few to show that the 0.5 m and 2 m lines differ in this; a frame gap came just before both. This is Porto on this simulator only. Source: the run's `2026-12-26-porto-window-comparison.md`.
