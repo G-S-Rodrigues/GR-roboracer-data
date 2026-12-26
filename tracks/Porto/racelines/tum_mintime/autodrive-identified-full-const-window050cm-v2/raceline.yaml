@@ -1,7 +1,7 @@
 format_version: 1
 track: porto
-vehicle_version: autodrive-roboracer-uncapped-window050-v1
-limit_set: autodrive-identified-full-const-window050cm-v1
+vehicle_version: autodrive-roboracer-uncapped-window050-v2
+limit_set: autodrive-identified-full-const-window050cm-v2
 optimizer: tum_mintime
 source:
   path: third_party/GR-roboracer-data/tracks/Porto/Porto.yaml
@@ -16,20 +16,20 @@ ground_truth_map:
   image_sha256: 404a72551715fbf48ebcbd5b3b4093fcdf62934fb815898b144a017fe2c02efe
 vehicle:
   path: config/vehicles/autodrive_roboracer_uncapped_window050.yaml
-  sha256: 4092ff77e0f9a030e755d4ba818da20f25a16453b0a08898e33c123da792a3a5
-  ggv_sha256: 040b0a2ae134ff4ce5eba5d8470f02a5804691ad59616132f4f5829556854844
-  ax_max_machines_sha256: 71cf690a4557d29fc00ffb6869f2a3cdcce808e585a25a7e3d4f31fee7d96721
+  sha256: 1fd61878e00d6ec410699e36c880d5b683c465520b7f39207e5c1305a9411ef3
+  ggv_sha256: 431ae26ef9adbbe007297f721691323fda160be2f6eac6f6933b327b770b49d7
+  ax_max_machines_sha256: 741faf2b01d5036a67f984305b3aad3fb8fd69516319a52eb72ea6cc055128d5
   planning_sha256: 668803442a155300581d1ce973d0a6c39bcb8bb4939cb94cf89da5fab9ec087a
   dynamics_sha256: 17ad70e129251748111c23c173fc488f284dc3f201f29e5ca32da87e7d0e81d3
   tyres_sha256: be0fe671b1476696396f1220d84293b00a38467c81133f1f64529c2d26618a3d
 code:
-  raceline/__main__.py: e1c28eb13bcf705e39abef13018ef6e9b3bcf77f
-  raceline/extract.py: 9ba6b219cd34d0a72d6253b0267d47529c30b4c0
+  raceline/__main__.py: 8661bfe7f72831143785fabb3028f253d6afb723
+  raceline/extract.py: a20e1e5eda4d746a5ef455df0391fb53e8964240
   raceline/geometry.py: 4c585f7c0f19531314025a69f0401c4ccc41e6b1
   raceline/live_view.py: 5ae82cd145f9c68d6a8b9a1df3cf3b7ab60b9d9b
-  raceline/optimize.py: 7130c561f3e67ba574ba1d365a90e159f61ace46
+  raceline/optimize.py: 625ee3f5075c7db982b5a5afcac50d9777e65764
   raceline/track.py: b91188143b957b23f86e9f5e9fadb600965be328
-  raceline/tum.py: 65c5ad8ff62de791c55305f95f54dd7c0a49ce77
+  raceline/tum.py: de843cdf94c3b6e26d791405f7612501ee96b4a4
   raceline/vehicle.py: 9869e4ddcd04630631f96ef9d0f3cd58a66ba060
   raceline/verify.py: 4392abaeaeab73b762eaf130a3e6ec310d7202af
   tum_env/live_sink.py: a2a89680d1f48f2de1c35f9215b93e8ae4a5f946
@@ -63,19 +63,19 @@ parameters:
     \n[OPTIMIZATION_OPTIONS]\noptim_opts_mincurv={\"width_opt\": 0.8,\n          \
     \          \"iqp_iters_min\": 5,\n                    \"iqp_curverror_allowed\"\
     : 0.1}\noptim_opts_mintime={\"width_opt\": 1.09, \"penalty_delta\": 1.0, \"penalty_F\"\
-    : 0.1, \"mue\": 0.98, \"n_gauss\": 5, \"dn\": 0.025, \"limit_energy\": false,\
-    \ \"energy_limit\": 2.0, \"safe_traj\": false, \"ax_pos_safe\": null, \"ax_neg_safe\"\
-    : null, \"ay_safe\": null, \"w_tr_reopt\": 1.0, \"w_veh_reopt\": 0.8, \"w_add_spl_regr\"\
-    : 0.0, \"step_non_reg\": 0, \"eps_kappa\": 0.02}\nvehicle_params_mintime={\"wheelbase_front\"\
-    : 0.16868, \"wheelbase_rear\": 0.15532, \"track_width_front\": 0.236, \"track_width_rear\"\
-    : 0.236, \"cog_z\": 0.07354, \"I_z\": 0.03264, \"liftcoeff_front\": 0.0, \"liftcoeff_rear\"\
-    : 0.0, \"k_brake_front\": 0.5, \"k_drive_front\": 0.5, \"k_roll\": 0.5, \"t_delta\"\
-    : 0.163625, \"t_drive\": 0.1, \"t_brake\": 0.1, \"power_max\": 90.1159, \"f_drive_max\"\
-    : 18.295228, \"f_brake_max\": 18.36324, \"delta_max\": 0.5236, \"omega_z_max\"\
-    : 12.0}\ntire_params_mintime={\"c_roll\": 0.0, \"f_z0\": 8.6, \"B_front\": 3.9316666666666666,\
-    \ \"C_front\": 1.2, \"eps_front\": -0.1, \"E_front\": 0.85, \"B_rear\": 4.546833333333334,\
-    \ \"C_rear\": 1.2, \"eps_rear\": -0.1, \"E_rear\": 0.85}\npwr_params_mintime={\"\
-    pwr_behavior\": false}\n"
+    : 0.1, \"mue\": 0.7192660550458715, \"n_gauss\": 5, \"dn\": 0.025, \"limit_energy\"\
+    : false, \"energy_limit\": 2.0, \"safe_traj\": false, \"ax_pos_safe\": null, \"\
+    ax_neg_safe\": null, \"ay_safe\": null, \"w_tr_reopt\": 1.0, \"w_veh_reopt\":\
+    \ 0.8, \"w_add_spl_regr\": 0.0, \"step_non_reg\": 0, \"eps_kappa\": 0.02}\nvehicle_params_mintime={\"\
+    wheelbase_front\": 0.16868, \"wheelbase_rear\": 0.15532, \"track_width_front\"\
+    : 0.236, \"track_width_rear\": 0.236, \"cog_z\": 0.07354, \"I_z\": 0.03264, \"\
+    liftcoeff_front\": 0.0, \"liftcoeff_rear\": 0.0, \"k_brake_front\": 0.5, \"k_drive_front\"\
+    : 0.5, \"k_roll\": 0.5, \"t_delta\": 0.163625, \"t_drive\": 0.1, \"t_brake\":\
+    \ 0.1, \"power_max\": 90.1159, \"f_drive_max\": 18.295228, \"f_brake_max\": 18.36324,\
+    \ \"delta_max\": 0.5236, \"omega_z_max\": 12.0}\ntire_params_mintime={\"c_roll\"\
+    : 0.0, \"f_z0\": 8.6, \"B_front\": 3.9316666666666666, \"C_front\": 1.2, \"eps_front\"\
+    : -0.1, \"E_front\": 0.85, \"B_rear\": 4.546833333333334, \"C_rear\": 1.2, \"\
+    eps_rear\": -0.1, \"E_rear\": 0.85}\npwr_params_mintime={\"pwr_behavior\": false}\n"
   curvature_window: 0.5
   tyre_set: gym_fit
   solver_options:
@@ -85,8 +85,8 @@ parameters:
     threads: 3
     exact_arc_length: true
   reference:
-    path: third_party/GR-roboracer-data/tracks/Porto/racelines/tum_mintime/autodrive-identified-full-const-window050cm-v1/reference.csv
-    sha256: 2d9bbe99acf0190605437d8c9dc7dc36d733ee4c0e565eb371443e11d83106d9
+    path: third_party/GR-roboracer-data/tracks/Porto/racelines/tum_mintime/autodrive-identified-full-const-window050cm-v2/reference.csv
+    sha256: 9b92d3d25c6502ee0b255da46f2d3a9d91bb9b487fd2dbb679ccf47256982757
     margin: 0.4
     passes: 2
     ini: "[GENERAL_OPTIONS]\nggv_file=\"ggv.csv\"\nax_max_machines_file=\"ax_max_machines.csv\"\
@@ -101,17 +101,19 @@ parameters:
       : 5,\n                    \"iqp_curverror_allowed\": 0.1}\n"
   speed_reprofile:
     limit_scale: 0.995
+    shared_grip:
+      linear_drag: 0.273
 verdict:
   ok: true
   min_clearance:
-    input: 0.5204326149637792
-    input_unobserved: 0.5383528558006606
-    ground_truth: 0.5143901585727112
-    ground_truth_tip_cells: 0.7976616611268363
-    ground_truth_judged: 0.5143901585727112
-  max_abs_kappa: 1.0384871242565004
-  max_ay_ratio: 0.9893895006599323
-  max_ax_ratio: 0.9950000000000152
+    input: 0.5210341775462751
+    input_unobserved: 0.5392894919715865
+    ground_truth: 0.5203461773544138
+    ground_truth_tip_cells: 0.8107782962289305
+    ground_truth_judged: 0.5203461773544138
+  max_abs_kappa: 1.0440764867118906
+  max_ay_ratio: 0.9949999999999999
+  max_ax_ratio: 0.9950000000000145
   unobserved_share:
     input: 0.0137434554973822
     ground_truth: 0.0
@@ -133,9 +135,9 @@ verdict:
       reach: 0.3561668755337233
       cells_at_tip: 0.0
       observed: true
-      governs: 4
-      polygon_min: 0.634619713791116
-      cells_min: 0.7976616611268363
+      governs: 3
+      polygon_min: 0.64902985751635
+      cells_min: 0.8107782962289305
     - xy:
       - 3.2376192574179727
       - 0.24806181400245142
@@ -143,31 +145,32 @@ verdict:
       cells_at_tip: 0.09622332723806595
       observed: true
       governs: 21
-      polygon_min: 0.5414257501181914
-      cells_min: 0.8968938721514946
+      polygon_min: 0.5368754871332873
+      cells_min: 0.843180602188022
 solver:
   status: Solve_Succeeded
   iterations: 73
-  wall_s: 1.781932332999986
+  wall_s: 0.8916490270003123
 report:
-  lap_estimate_s: 6.295723905184222
+  lap_estimate_s: 7.03610000124163
   active_limits:
-    grip: 0.75
-    drive: 0.1
-    braking: 0.016666666666666666
+    grip: 0.8333333333333334
+    drive: 0.0
+    braking: 0.0
     steering: 0.0
     speed_cap: 0.0
     yaw_rate: 0.0
-    none: 0.2
+    none: 0.16666666666666666
   combined_grip:
-    max: 0.9925853924472172
-    share_over: 0.0
-  top_speed_mps: 7.748617281837641
+    max: 1.0664127498368146
+    share_over: 0.013416011655682155
+  top_speed_mps: 7.409646205649761
   hardest_braking:
-    decel_mps2: 5.593868143999405
-    speed_mps: 7.503767754155342
+    decel_mps2: 5.135844376712854
+    speed_mps: 7.252878730485249
 command: python -m raceline --map third_party/GR-roboracer-data/tracks/Porto/Porto.yaml
   --walls observed --start-pose 0 0 3.14159 --direction cw --ground-truth-track config/tracks/porto.yaml
   --ground-truth-map third_party/GR-roboracer-data/tracks/Porto/Porto.yaml --vehicle
-  config/vehicles/autodrive_roboracer_uncapped_window050.yaml --limit-set autodrive-identified-full-const-window050cm-v1
-  --optimizer tum_mintime --curvature-window 0.5 --reprofile-speed --timeout 1800
+  config/vehicles/autodrive_roboracer_uncapped_window050.yaml --limit-set autodrive-identified-full-const-window050cm-v2
+  --optimizer tum_mintime --curvature-window 0.5 --reprofile-speed --share-grip 0.273
+  --timeout 1800
