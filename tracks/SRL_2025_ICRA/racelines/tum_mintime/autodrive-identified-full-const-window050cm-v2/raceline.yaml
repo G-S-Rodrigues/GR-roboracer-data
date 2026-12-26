@@ -1,0 +1,161 @@
+format_version: 1
+track: srl_2025_icra
+vehicle_version: autodrive-roboracer-uncapped-window050-v2
+limit_set: autodrive-identified-full-const-window050cm-v2
+optimizer: tum_mintime
+source:
+  path: third_party/GR-roboracer-data/tracks/SRL_2025_ICRA/SRL_2025_ICRA.yaml
+  sha256: 60b2d7417fb639df96767a4c3fa87ec9a30cb1d06f8b8d1a3a6d618b435c8cdf
+  image_sha256: f54c899f76157fcbb7cbe96c03b21574b0d8676834ba448f3986cb7b18988863
+ground_truth:
+  path: config/tracks/srl_2025_icra.yaml
+  sha256: c15981b530548a913682486adbe438d681d465b83d3b6863c5a06a7babbd4986
+ground_truth_map:
+  path: third_party/GR-roboracer-data/tracks/SRL_2025_ICRA/SRL_2025_ICRA.yaml
+  sha256: 60b2d7417fb639df96767a4c3fa87ec9a30cb1d06f8b8d1a3a6d618b435c8cdf
+  image_sha256: f54c899f76157fcbb7cbe96c03b21574b0d8676834ba448f3986cb7b18988863
+vehicle:
+  path: config/vehicles/autodrive_roboracer_uncapped_window050.yaml
+  sha256: 1fd61878e00d6ec410699e36c880d5b683c465520b7f39207e5c1305a9411ef3
+  ggv_sha256: 431ae26ef9adbbe007297f721691323fda160be2f6eac6f6933b327b770b49d7
+  ax_max_machines_sha256: 741faf2b01d5036a67f984305b3aad3fb8fd69516319a52eb72ea6cc055128d5
+  planning_sha256: 668803442a155300581d1ce973d0a6c39bcb8bb4939cb94cf89da5fab9ec087a
+  dynamics_sha256: 17ad70e129251748111c23c173fc488f284dc3f201f29e5ca32da87e7d0e81d3
+  tyres_sha256: be0fe671b1476696396f1220d84293b00a38467c81133f1f64529c2d26618a3d
+code:
+  raceline/__main__.py: 8661bfe7f72831143785fabb3028f253d6afb723
+  raceline/extract.py: a20e1e5eda4d746a5ef455df0391fb53e8964240
+  raceline/geometry.py: 4c585f7c0f19531314025a69f0401c4ccc41e6b1
+  raceline/live_view.py: 5ae82cd145f9c68d6a8b9a1df3cf3b7ab60b9d9b
+  raceline/optimize.py: 625ee3f5075c7db982b5a5afcac50d9777e65764
+  raceline/track.py: b91188143b957b23f86e9f5e9fadb600965be328
+  raceline/tum.py: de843cdf94c3b6e26d791405f7612501ee96b4a4
+  raceline/vehicle.py: 9869e4ddcd04630631f96ef9d0f3cd58a66ba060
+  raceline/verify.py: 4392abaeaeab73b762eaf130a3e6ec310d7202af
+  tum_env/live_sink.py: a2a89680d1f48f2de1c35f9215b93e8ae4a5f946
+  tum_env/pyproject.toml: 11676d0c3842abdb936bca0869aafd47e44aa5e9
+  tum_env/run_tum.py: 01275d46629efc8157ae6f75397cd2bd8aa9cec5
+  tum_env/run_tum_mintime.py: a6f2483bc1941836a2d94d1996b4bc3acb019c67
+  tum_env/uv.lock: 8a3e1117d7e0f2dc16d676f1e4f91c1631e652fd
+tum:
+  global-racetrajectory-optimization: global-racetrajectory-optimization @ git+https://github.com/G-S-Rodrigues/GR-roboracer-global_racetrajectory_optimization@9f20ef71334dcf7740b985664e488a9bb355e88c
+  trajectory-planning-helpers: trajectory-planning-helpers @ git+https://github.com/G-S-Rodrigues/GR-roboracer-trajectory_planning_helpers@b443551913a928899252a8058acf3b1bae399834
+parameters:
+  margin: 0.35
+  safety_width: 0.97
+  passes: 1
+  allowance: 0.15
+  walls: drawn
+  start_pose:
+  - 2.176
+  - 7.223
+  - -0.7854
+  direction: cw
+  ini: "[GENERAL_OPTIONS]\nggv_file=\"ggv.csv\"\nax_max_machines_file=\"ax_max_machines.csv\"\
+    \nstepsize_opts={\"stepsize_prep\": 0.05,\n               \"stepsize_reg\": 0.5,\n\
+    \               \"stepsize_interp_after_opt\": 0.1}\nreg_smooth_opts={\"k_reg\"\
+    : 3,\n                 \"s_reg\": 1}\nveh_params={\"v_max\": 23.0,\n         \
+    \   \"length\": 0.5,\n            \"width\": 0.270000,\n            \"mass\":\
+    \ 3.47,\n            \"dragcoeff\": 0.0,\n            \"curvlim\": 1.781950314,\n\
+    \            \"g\": 9.81}\nvel_calc_opts={\"dyn_model_exp\": 1.0,\n          \
+    \     \"vel_profile_conv_filt_window\": null}\n\ncurv_calc_opts={\"d_preview_curv\"\
+    : 0.5, \"d_review_curv\": 0.5, \"d_preview_head\": 1.0, \"d_review_head\": 1.0}\n\
+    \n[OPTIMIZATION_OPTIONS]\noptim_opts_mincurv={\"width_opt\": 0.8,\n          \
+    \          \"iqp_iters_min\": 5,\n                    \"iqp_curverror_allowed\"\
+    : 0.1}\noptim_opts_mintime={\"width_opt\": 0.99, \"penalty_delta\": 1.0, \"penalty_F\"\
+    : 0.1, \"mue\": 0.7192660550458715, \"n_gauss\": 5, \"dn\": 0.025, \"limit_energy\"\
+    : false, \"energy_limit\": 2.0, \"safe_traj\": false, \"ax_pos_safe\": null, \"\
+    ax_neg_safe\": null, \"ay_safe\": null, \"w_tr_reopt\": 1.0, \"w_veh_reopt\":\
+    \ 0.8, \"w_add_spl_regr\": 0.0, \"step_non_reg\": 0, \"eps_kappa\": 0.02}\nvehicle_params_mintime={\"\
+    wheelbase_front\": 0.16868, \"wheelbase_rear\": 0.15532, \"track_width_front\"\
+    : 0.236, \"track_width_rear\": 0.236, \"cog_z\": 0.07354, \"I_z\": 0.03264, \"\
+    liftcoeff_front\": 0.0, \"liftcoeff_rear\": 0.0, \"k_brake_front\": 0.5, \"k_drive_front\"\
+    : 0.5, \"k_roll\": 0.5, \"t_delta\": 0.163625, \"t_drive\": 0.1, \"t_brake\":\
+    \ 0.1, \"power_max\": 90.1159, \"f_drive_max\": 18.295228, \"f_brake_max\": 18.36324,\
+    \ \"delta_max\": 0.5236, \"omega_z_max\": 12.0}\ntire_params_mintime={\"c_roll\"\
+    : 0.0, \"f_z0\": 8.6, \"B_front\": 3.9316666666666666, \"C_front\": 1.2, \"eps_front\"\
+    : -0.1, \"E_front\": 0.85, \"B_rear\": 4.546833333333334, \"C_rear\": 1.2, \"\
+    eps_rear\": -0.1, \"E_rear\": 0.85}\npwr_params_mintime={\"pwr_behavior\": false}\n"
+  curvature_window: 0.5
+  tyre_set: gym_fit
+  solver_options:
+    mu_init: 0.001
+    max_iter: 3036
+    max_wall_time_s: 1200
+    threads: 3
+    exact_arc_length: true
+  reference:
+    path: third_party/GR-roboracer-data/tracks/SRL_2025_ICRA/racelines/tum_mintime/autodrive-identified-full-const-window050cm-v2/reference.csv
+    sha256: 13201496c2306d3c45ce351a62c00d0087e373179a52fcb32d1dcc4ed054dde0
+    margin: 0.35
+    passes: 2
+    ini: "[GENERAL_OPTIONS]\nggv_file=\"ggv.csv\"\nax_max_machines_file=\"ax_max_machines.csv\"\
+      \nstepsize_opts={\"stepsize_prep\": 0.05,\n               \"stepsize_reg\":\
+      \ 0.2,\n               \"stepsize_interp_after_opt\": 0.1}\nreg_smooth_opts={\"\
+      k_reg\": 3,\n                 \"s_reg\": 1}\nveh_params={\"v_max\": 23.0,\n\
+      \            \"length\": 0.5,\n            \"width\": 0.270000,\n          \
+      \  \"mass\": 3.47,\n            \"dragcoeff\": 0.0,\n            \"curvlim\"\
+      : 1.781950314,\n            \"g\": 9.81}\nvel_calc_opts={\"dyn_model_exp\":\
+      \ 1.0,\n               \"vel_profile_conv_filt_window\": null}\n\n[OPTIMIZATION_OPTIONS]\n\
+      optim_opts_mincurv={\"width_opt\": 0.8,\n                    \"iqp_iters_min\"\
+      : 5,\n                    \"iqp_curverror_allowed\": 0.1}\n"
+  repair:
+    applied: true
+    band: 0.1
+    width_extra: 0.02
+  speed_reprofile:
+    limit_scale: 0.995
+    shared_grip:
+      linear_drag: 0.273
+verdict:
+  ok: true
+  min_clearance:
+    input: 0.476736248738334
+    ground_truth: 0.34321272099217964
+    ground_truth_tip_cells: 0.47822902828347
+    ground_truth_judged: 0.34321272099217964
+  max_abs_kappa: 1.384072352022885
+  max_ay_ratio: 0.9950000000000002
+  max_ax_ratio: 0.9950000000000326
+  unobserved_share:
+    input: 0.0
+    ground_truth: 0.0
+  tips:
+    input: []
+    ground_truth:
+    - xy:
+      - 1.5537618735825707
+      - 6.867688645773449
+      reach: 0.11580241406813933
+      cells_at_tip: 0.06940164577344846
+      observed: true
+      governs: 6
+      polygon_min: 0.35729710105841656
+      cells_min: 0.47822902828347
+solver:
+  status: Solve_Succeeded
+  iterations: 89
+  wall_s: 3.9268213420000393
+report:
+  lap_estimate_s: 12.017394568920597
+  active_limits:
+    grip: 0.7545454545454545
+    drive: 0.11818181818181818
+    braking: 0.05454545454545454
+    steering: 0.0
+    speed_cap: 0.0
+    yaw_rate: 0.0
+    none: 0.13636363636363635
+  combined_grip:
+    max: 1.0803669401060538
+    share_over: 0.05425125317820662
+  top_speed_mps: 9.65596999219859
+  hardest_braking:
+    decel_mps2: 7.775312069591267
+    speed_mps: 9.65596999219859
+command: python -m raceline --map third_party/GR-roboracer-data/tracks/SRL_2025_ICRA/SRL_2025_ICRA.yaml
+  --walls drawn --margin 0.35 --repair --start-pose 2.176 7.223 -0.7854 --direction
+  cw --ground-truth-track config/tracks/srl_2025_icra.yaml --ground-truth-map third_party/GR-roboracer-data/tracks/SRL_2025_ICRA/SRL_2025_ICRA.yaml
+  --vehicle config/vehicles/autodrive_roboracer_uncapped_window050.yaml --limit-set
+  autodrive-identified-full-const-window050cm-v2 --optimizer tum_mintime --curvature-window
+  0.5 --reprofile-speed --share-grip 0.273 --timeout 1800
